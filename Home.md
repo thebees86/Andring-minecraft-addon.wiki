@@ -1,0 +1,1 @@
+Welcome to the wiki for my addon! You can find pages for all of the blocks, items, entities, and features here.
